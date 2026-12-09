@@ -75,7 +75,7 @@ I really want to see this project grow and make it a viable solution for other m
 
 If you make your changes public, I would appreciate a short shout-out. A link to this repo and a note with the license in your README is enough, or you can just copy and paste this template:
 ```markdown 
-   Origin: https://github.com/Joniisi007/Semi_digital_Controller (by Joniisi007)
+   Origin: https://github.com/Joniisi007/Semi_digital_Controller-new.git (by Joniisi007)
    Original license: CC BY-NC 4.0
 ```
 ## 📝 Coming eventually
