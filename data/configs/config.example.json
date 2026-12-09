@@ -1,0 +1,6 @@
+{
+  "wlan": "your WLAN name",
+  "pww": "your WLAN password",
+  "hotspot": "your hotspot name",
+  "pwh": "your hotspot password"
+}
